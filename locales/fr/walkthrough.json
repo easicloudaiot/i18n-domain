@@ -145,7 +145,9 @@
       "context": { "title": "Choisissez un client", "description": "Les bâtiments se créent dans un client. Choisissez-en un dans le sélecteur de lieu." },
       "open": { "title": "Ajoutez un bâtiment", "description": "Ajoutez un bâtiment à ce client." },
       "name": { "title": "Nommez-le", "description": "Le nom du bâtiment." },
-      "save": { "title": "Enregistrez", "description": "Créez le bâtiment." },
+      "next": { "title": "Passez au contour", "description": "Remplissez l'adresse, puis appuyez sur Suivant pour tracer le bâtiment." },
+      "perimeter": { "title": "Tracez le bâtiment", "description": "Cliquez sur la carte à chacun des quatre coins du bâtiment, en faisant le tour." },
+      "save": { "title": "Enregistrez", "description": "Appuyez sur Terminer pour créer le bâtiment." },
       "done": { "title": "Bâtiment créé", "description": "Choisissez-le dans le sélecteur de lieu pour y ajouter des étages." },
       "sidebar": { "title": "L'arbre s'agrandit", "description": "Le bâtiment se place maintenant sous votre client. La hiérarchie se remplit à mesure." },
       "topbar": { "title": "Tout suit votre sélection", "description": "L'en-tête indique votre emplacement. Ce que vous choisissez dans le sélecteur de lieu détermine les actifs, appareils et accès affichés." }

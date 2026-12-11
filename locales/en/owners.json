@@ -43,6 +43,11 @@
     "updatedSuccess": "Building updated successfully",
     "deletedSuccess": "Building deleted successfully",
     "createBtn": "Create building",
+    "steps": {
+      "details": "Building details",
+      "perimeter": "Building perimeter",
+      "perimeterSubtitle": "Draw the building's outline on the map"
+    },
     "sectionPerimeter": "Building perimeter corners",
     "perimeterRequired": "4 required",
     "nameLabel": "Building name *",

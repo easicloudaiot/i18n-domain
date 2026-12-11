@@ -43,6 +43,11 @@
     "updatedSuccess": "Bâtiment mis à jour avec succès",
     "deletedSuccess": "Bâtiment supprimé avec succès",
     "createBtn": "Créer le bâtiment",
+    "steps": {
+      "details": "Détails du bâtiment",
+      "perimeter": "Périmètre du bâtiment",
+      "perimeterSubtitle": "Tracez le contour du bâtiment sur la carte"
+    },
     "sectionPerimeter": "Coins du périmètre du bâtiment",
     "perimeterRequired": "4 requis",
     "nameLabel": "Nom du bâtiment *",
