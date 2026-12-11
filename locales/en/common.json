@@ -238,6 +238,9 @@
     "poweredBy": "Powered by Geoapify",
     "osmCredit": "© OpenStreetMap contributors"
   },
+  "mapDraw": {
+    "dropCorner": "Click to drop a corner"
+  },
   "form": {
     "email": "Email address",
     "phone": "Phone number",

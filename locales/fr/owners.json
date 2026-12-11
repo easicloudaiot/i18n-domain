@@ -64,7 +64,6 @@
     "draw": {
       "mapLabel": "Carte pour tracer le périmètre du bâtiment",
       "next": "Cliquez sur la carte pour placer le coin {{n}} sur {{total}}",
-      "tooltip": "Cliquez pour placer un coin",
       "complete": "Périmètre tracé. Annulez ou effacez pour le retracer.",
       "undo": "Annuler",
       "clear": "Effacer",
