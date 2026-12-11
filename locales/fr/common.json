@@ -232,6 +232,12 @@
     "resultCount_other": "{{formatted}} résultats"
   },
   "timeRange": "Plage de temps",
+  "addressSuggest": {
+    "label": "Suggestions d'adresses",
+    "noMatches": "Aucune adresse correspondante",
+    "poweredBy": "Propulsé par Geoapify",
+    "osmCredit": "© les contributeurs d'OpenStreetMap"
+  },
   "form": {
     "email": "Adresse courriel",
     "phone": "Numéro de téléphone",
