@@ -49,7 +49,19 @@
     "typeLabel": "Type de bâtiment *",
     "pictureLabel": "URL de l'image du bâtiment",
     "colorLabel": "Couleur du bâtiment *",
-    "perimeterIntro": "Définissez le périmètre du bâtiment en précisant les coordonnées de chaque coin. Les points seront reliés dans l'ordre : Haut gauche → Haut droit → Bas droit → Bas gauche → retour au Haut gauche.",
+    "perimeterIntro": "Cliquez sur la carte pour placer les quatre coins du bâtiment, en faisant le tour. Chaque coin remplit son champ ci-dessous, où vous pouvez l'ajuster.",
+    "draw": {
+      "mapLabel": "Carte pour tracer le périmètre du bâtiment",
+      "next": "Cliquez sur la carte pour placer le coin {{n}} sur {{total}}",
+      "complete": "Périmètre tracé. Annulez ou effacez pour le retracer.",
+      "undo": "Annuler",
+      "clear": "Effacer",
+      "problem": {
+        "duplicate": "Deux coins sont au même point. Déplacez-en un.",
+        "crossing": "Les côtés se croisent. Placez les coins dans l'ordre autour du bâtiment.",
+        "flat": "Les coins sont alignés. Répartissez-les autour du bâtiment."
+      }
+    },
     "corners": {
       "topLeft": "Haut gauche (HG)",
       "topRight": "Haut droit (HD)",

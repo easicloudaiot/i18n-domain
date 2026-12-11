@@ -49,7 +49,19 @@
     "typeLabel": "Building type *",
     "pictureLabel": "Building picture URL",
     "colorLabel": "Building color *",
-    "perimeterIntro": "Define the building's perimeter by specifying the coordinates of each corner. Points will be connected in order: Top Left → Top Right → Bottom Right → Bottom Left → back to Top Left.",
+    "perimeterIntro": "Click the map to place the building's four corners, going around it. Each corner fills its field below, where you can fine-tune it.",
+    "draw": {
+      "mapLabel": "Map to draw the building's perimeter on",
+      "next": "Click the map to place corner {{n}} of {{total}}",
+      "complete": "Perimeter drawn. Undo or Clear to redraw it.",
+      "undo": "Undo",
+      "clear": "Clear",
+      "problem": {
+        "duplicate": "Two corners are the same point. Move one of them.",
+        "crossing": "The edges cross. Place the corners in order around the building.",
+        "flat": "The corners lie on one line. Spread them around the building."
+      }
+    },
     "corners": {
       "topLeft": "Top Left (TL)",
       "topRight": "Top Right (TR)",
