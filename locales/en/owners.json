@@ -50,6 +50,12 @@
     "pictureLabel": "Building picture URL",
     "colorLabel": "Building color *",
     "perimeterIntro": "Click the map to place the building's four corners, going around it. Each corner fills its field below, where you can fine-tune it.",
+    "locate": {
+      "looking": "Finding the address on the map…",
+      "notFound": "Couldn't find this address on the map. Check it, or enter the latitude and longitude.",
+      "failed": "The address lookup isn't available right now. Enter the latitude and longitude instead.",
+      "found": "Located from the address. Map data © OpenStreetMap contributors"
+    },
     "draw": {
       "mapLabel": "Map to draw the building's perimeter on",
       "next": "Click the map to place corner {{n}} of {{total}}",
