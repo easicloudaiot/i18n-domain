@@ -64,6 +64,7 @@
     "draw": {
       "mapLabel": "Map to draw the building's perimeter on",
       "next": "Click the map to place corner {{n}} of {{total}}",
+      "tooltip": "Click to drop a corner",
       "complete": "Perimeter drawn. Undo or Clear to redraw it.",
       "undo": "Undo",
       "clear": "Clear",
