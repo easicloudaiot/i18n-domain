@@ -62,5 +62,9 @@
     "end": "End",
     "direction": "Direction"
   },
-  "buildingsFailed": "Buildings couldn’t load"
+  "buildingsFailed": "Buildings couldn’t load",
+  "layeredMap": {
+    "noPlan": "This floor has no plan yet.",
+    "noDimensions": "This floor's size isn't set, so its plan can't be drawn."
+  }
 }

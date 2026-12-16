@@ -65,5 +65,9 @@
     "end": "Fin",
     "direction": "Direction"
   },
-  "buildingsFailed": "Impossible de charger les bâtiments"
+  "buildingsFailed": "Impossible de charger les bâtiments",
+  "layeredMap": {
+    "noPlan": "Cet étage n’a pas encore de plan.",
+    "noDimensions": "Les dimensions de cet étage ne sont pas définies : son plan ne peut pas être affiché."
+  }
 }

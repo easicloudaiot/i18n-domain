@@ -595,7 +595,8 @@
       "dwell": "Temps passé",
       "traffic": "Arrivées",
       "journey": "Parcours",
-      "stats": "Totaux"
+      "stats": "Totaux",
+      "map": "Carte"
     },
     "chart": {
       "bar": "Barres",
@@ -616,7 +617,8 @@
       "dwell_open": "Encore ici maintenant",
       "dwell_places": "Temps passé par emplacement",
       "traffic": "Arrivées et départs",
-      "stats": "Actifs, appareils et utilisateurs"
+      "stats": "Actifs, appareils et utilisateurs",
+      "map": "Où ils se trouvent"
     },
     "visibility": {
       "PRIVATE": "Vous seul",
@@ -693,7 +695,15 @@
       "sectionDisplay": "Comment l'afficher",
       "sectionName": "Nom et largeur",
       "showAs": "Afficher en",
-      "changeData": "Changer de données"
+      "changeData": "Changer de données",
+      "layerLabelTooLong": "Le nom du calque est limité à 60 caractères.",
+      "layerN": "Calque {{n}}",
+      "removeLayer": "Retirer le calque",
+      "layerSource": "Afficher",
+      "layerLabel": "Nom dans la légende",
+      "addLayer": "Ajouter un calque",
+      "layerCount_one": "{{count}} calque sur {{max}}",
+      "layerCount_other": "{{count}} calques sur {{max}}"
     },
     "toast": {
       "created": "Rapport créé",
@@ -782,8 +792,20 @@
         "stats": "Les actifs, appareils et utilisateurs d'ici, comme dans la vue d'ensemble.",
         "dwell": "Combien de temps les actifs restent ici, par type ou par emplacement.",
         "traffic": "Arrivées, départs et premières détections sur une période.",
-        "journey": "Les trajets d'un parcours : résumé, étapes, tendance ou abandons."
+        "journey": "Les trajets d'un parcours : résumé, étapes, tendance ou abandons.",
+        "map": "Où se trouvent les choses : jusqu’à cinq calques, chacun de sa couleur."
       }
+    },
+    "map": {
+      "clickToOpen": "Cliquez pour ouvrir",
+      "wheelHint": "Utilisez Ctrl + molette pour zoomer sur la carte",
+      "wheelHintMac": "Utilisez ⌘ + molette pour zoomer sur la carte",
+      "noPlace": "Une carte montre un bâtiment, un étage ou une zone. Ouvrez le rapport à l’un d’eux.",
+      "legend": "Légende",
+      "notPlaced_one": "({{count}} absent de la carte)",
+      "notPlaced_other": "({{count}} absents de la carte)",
+      "clusterCard": "{{count}} · {{label}}",
+      "open": "Ouvrir"
     }
   },
   "errors": {

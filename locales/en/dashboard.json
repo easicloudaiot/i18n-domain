@@ -595,7 +595,8 @@
       "dwell": "Time spent",
       "traffic": "Arrivals",
       "journey": "Journey",
-      "stats": "Counts"
+      "stats": "Counts",
+      "map": "Map"
     },
     "chart": {
       "bar": "Bars",
@@ -616,7 +617,8 @@
       "dwell_open": "Still here now",
       "dwell_places": "Time spent by place",
       "traffic": "Arrivals and departures",
-      "stats": "Assets, devices and users"
+      "stats": "Assets, devices and users",
+      "map": "Where they are"
     },
     "visibility": {
       "PRIVATE": "Only you",
@@ -693,7 +695,15 @@
       "sectionDisplay": "How to show it",
       "sectionName": "Name and width",
       "showAs": "Show as",
-      "changeData": "Change data"
+      "changeData": "Change data",
+      "layerLabelTooLong": "Keep the layer name to 60 characters.",
+      "layerN": "Layer {{n}}",
+      "removeLayer": "Remove layer",
+      "layerSource": "Show",
+      "layerLabel": "Name in the legend",
+      "addLayer": "Add layer",
+      "layerCount_one": "{{count}} of {{max}} layers",
+      "layerCount_other": "{{count}} of {{max}} layers"
     },
     "toast": {
       "created": "Report created",
@@ -782,8 +792,20 @@
         "stats": "Assets, devices and users here, as on the Overview.",
         "dwell": "How long assets stay here, by type or by place.",
         "traffic": "Arrivals, departures and first sightings over a time window.",
-        "journey": "One journey's runs: headline, steps, trend or breaks."
+        "journey": "One journey's runs: headline, steps, trend or breaks.",
+        "map": "Where things are: up to five layers, each in its own colour."
       }
+    },
+    "map": {
+      "clickToOpen": "Click to open",
+      "wheelHint": "Use Ctrl + scroll to zoom the map",
+      "wheelHintMac": "Use ⌘ + scroll to zoom the map",
+      "noPlace": "A map shows a building, a floor or a zone. Open the report at one.",
+      "legend": "Legend",
+      "notPlaced_one": "({{count}} not on the map)",
+      "notPlaced_other": "({{count}} not on the map)",
+      "clusterCard": "{{count}} · {{label}}",
+      "open": "Open"
     }
   },
   "errors": {
