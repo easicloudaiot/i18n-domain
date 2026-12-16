@@ -511,6 +511,60 @@
       "label": "Choix",
       "placeholder": "Tapez pour rechercher…",
       "truncated": "Affichage des premiers résultats — précisez lequel vous voulez dire pour les restreindre."
+    },
+    "reportPlan": {
+      "title": "Plan du rapport",
+      "prompt": "Voici le rapport que je vais créer.",
+      "unreadable": "Le plan d’Eva pour ce rapport n’a pas pu être affiché. Redemandez, ou dites ce qu’il doit contenir.",
+      "keptAt": "Conservé à",
+      "zoneNote": "Les rapports sont conservés à un étage ; il figure aussi à {{zone}}.",
+      "for": "Pour",
+      "allTypes": "Tous les types d’actifs",
+      "name": "Nom",
+      "description": "Description (facultative)",
+      "sections": "Sections",
+      "window": "Période",
+      "share": "Partager avec tout le monde ici",
+      "cannotShare": "Vous ne pouvez pas partager de rapports ici : celui-ci reste privé.",
+      "cancel": "Annuler",
+      "create": "Créer le rapport",
+      "createBubble": "Créer « {{name}} »",
+      "nameRequired": "Donnez un nom au rapport.",
+      "nameTooLong": "Le nom est limité à {{max}} caractères.",
+      "descriptionTooLong": "La description est limitée à {{max}} caractères.",
+      "noSection": "Cochez au moins une section.",
+      "noJourney": "Cochez un parcours, ou décochez Parcours.",
+      "section": {
+        "COUNTS": "Décomptes",
+        "MAP": "Carte",
+        "STATUS": "Statut",
+        "WHERE": "Emplacement",
+        "TIME_SPENT": "Temps passé",
+        "HERE_NOW": "Présents maintenant",
+        "MOVEMENT": "Arrivées et départs",
+        "JOURNEYS": "Parcours",
+        "LIST": "Liste"
+      },
+      "sectionAbout": {
+        "COUNTS": "Combien, et combien sont manquants ou en transit",
+        "MAP": "Où ils se trouvent, un calque par type",
+        "STATUS": "Combien dans chaque statut de garde",
+        "WHERE": "Où ils sont maintenant, à côté de leur emplacement d’attache",
+        "TIME_SPENT": "Durée des séjours terminés ici",
+        "HERE_NOW": "Séjours encore en cours ici",
+        "MOVEMENT": "Ce qui est arrivé et reparti ici",
+        "JOURNEYS": "Synthèse et étapes de chaque parcours coché",
+        "LIST": "Chaque actif correspondant"
+      }
+    },
+    "reportCreated": {
+      "untitled": "Nouveau rapport",
+      "widgets_one": "{{count}} widget",
+      "widgets_other": "{{count}} widgets",
+      "open": "Ouvrir",
+      "nowViewing": "Affichage de « {{name}} »",
+      "unavailableNamed": "Impossible d’ouvrir ce rapport ici. Il est conservé à {{place}}.",
+      "unavailable": "Impossible d’ouvrir ce rapport d’ici. Retrouvez-le sur la page Rapports."
     }
   },
   "reports": {
@@ -806,7 +860,10 @@
       "notPlaced_other": "({{count}} absents de la carte)",
       "clusterCard": "{{count}} · {{label}}",
       "open": "Ouvrir"
-    }
+    },
+    "public": "Public",
+    "private": "Privé",
+    "unsaved": "Modifications non enregistrées dans ce rapport"
   },
   "errors": {
     "REPORT_PAGE_STALE": "Quelqu'un a enregistré ce rapport depuis que vous l'avez ouvert. Rechargez pour voir ses modifications.",

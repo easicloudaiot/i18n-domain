@@ -511,6 +511,60 @@
       "label": "Choice",
       "placeholder": "Type to search…",
       "truncated": "Showing the first matches — say more about which one you mean to narrow them down."
+    },
+    "reportPlan": {
+      "title": "Report plan",
+      "prompt": "Here's the report I'll make.",
+      "unreadable": "Eva's plan for this report couldn't be shown. Ask again, or say what you'd like it to include.",
+      "keptAt": "Kept at",
+      "zoneNote": "Reports are kept at a floor; it is listed at {{zone}} too.",
+      "for": "For",
+      "allTypes": "All asset types",
+      "name": "Name",
+      "description": "Description (optional)",
+      "sections": "Sections",
+      "window": "Time window",
+      "share": "Share with everyone here",
+      "cannotShare": "You can't share reports here, so this one stays private to you.",
+      "cancel": "Cancel",
+      "create": "Create report",
+      "createBubble": "Create \"{{name}}\"",
+      "nameRequired": "Give the report a name.",
+      "nameTooLong": "Keep the name to {{max}} characters.",
+      "descriptionTooLong": "Keep the description to {{max}} characters.",
+      "noSection": "Tick at least one section.",
+      "noJourney": "Tick a journey, or untick Journeys.",
+      "section": {
+        "COUNTS": "Counts",
+        "MAP": "Map",
+        "STATUS": "Status",
+        "WHERE": "Where they are",
+        "TIME_SPENT": "Time spent",
+        "HERE_NOW": "Here now",
+        "MOVEMENT": "Arrivals and departures",
+        "JOURNEYS": "Journeys",
+        "LIST": "List"
+      },
+      "sectionAbout": {
+        "COUNTS": "How many, and how many are missing or in transit",
+        "MAP": "Where they are, a layer per type",
+        "STATUS": "How many in each custody status",
+        "WHERE": "Where they are now, beside where they belong",
+        "TIME_SPENT": "How long finished stays last here",
+        "HERE_NOW": "Stays still open here",
+        "MOVEMENT": "What came and went here",
+        "JOURNEYS": "Headline and steps of each journey ticked",
+        "LIST": "Every matching asset"
+      }
+    },
+    "reportCreated": {
+      "untitled": "New report",
+      "widgets_one": "{{count}} widget",
+      "widgets_other": "{{count}} widgets",
+      "open": "Open",
+      "nowViewing": "Now viewing \"{{name}}\"",
+      "unavailableNamed": "Can't open that report here. It is kept at {{place}}.",
+      "unavailable": "Can't open that report from here. Find it on the Reports page."
     }
   },
   "reports": {
@@ -806,7 +860,10 @@
       "notPlaced_other": "({{count}} not on the map)",
       "clusterCard": "{{count}} · {{label}}",
       "open": "Open"
-    }
+    },
+    "public": "Public",
+    "private": "Private",
+    "unsaved": "Unsaved changes to this report"
   },
   "errors": {
     "REPORT_PAGE_STALE": "Someone saved this report since you opened it. Reload to see their changes.",
