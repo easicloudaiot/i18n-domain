@@ -863,7 +863,15 @@
     },
     "public": "Public",
     "private": "Private",
-    "unsaved": "Unsaved changes to this report"
+    "unsaved": "Unsaved changes to this report",
+    "pdf": {
+      "export": "Export PDF",
+      "preparing": "Preparing PDF…",
+      "documentTitle": "Report",
+      "generated": "Generated {{date}} {{zone}}",
+      "page": "Page {{page}} of {{pages}}",
+      "slow": "Some maps or figures are still loading. The PDF may be missing them."
+    }
   },
   "errors": {
     "REPORT_PAGE_STALE": "Someone saved this report since you opened it. Reload to see their changes.",

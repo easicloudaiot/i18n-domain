@@ -863,7 +863,15 @@
     },
     "public": "Public",
     "private": "Privé",
-    "unsaved": "Modifications non enregistrées dans ce rapport"
+    "unsaved": "Modifications non enregistrées dans ce rapport",
+    "pdf": {
+      "export": "Exporter en PDF",
+      "preparing": "Préparation du PDF…",
+      "documentTitle": "Rapport",
+      "generated": "Généré le {{date}} {{zone}}",
+      "page": "Page {{page}} sur {{pages}}",
+      "slow": "Certaines cartes ou certains chiffres sont encore en cours de chargement. Le PDF risque de ne pas les contenir."
+    }
   },
   "errors": {
     "REPORT_PAGE_STALE": "Quelqu'un a enregistré ce rapport depuis que vous l'avez ouvert. Rechargez pour voir ses modifications.",
